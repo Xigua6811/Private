@@ -127,7 +127,10 @@
               "state": {
                 "file": "261223上海电气水务公司拜访.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "261223上海电气水务公司拜访"
